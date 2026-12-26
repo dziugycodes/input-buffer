@@ -1,0 +1,19 @@
+{
+    "geode": "6.1.0",
+    "gd": { "win": "2.2091" },
+    "id": "player.input-buffer",
+    "name": "Input Buffer",
+    "version": "v1.0.0",
+    "developer": "player",
+    "description": "Early clicks fire on the first possible tick.",
+    "settings": {
+        "buffer-ticks": {
+            "type": "int",
+            "name": "Buffer (ticks)",
+            "description": "How early you can click. 240 ticks = 1 second. 0 turns it off.",
+            "default": 5,
+            "min": 0,
+            "max": 60
+        }
+    }
+}
